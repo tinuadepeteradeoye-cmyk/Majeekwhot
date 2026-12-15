@@ -9,6 +9,7 @@ function PrivacyPage() {
     <section className="content-page">
       <span className="page-kicker">Your information</span>
       <h1>Privacy</h1>
+      <p>MajeekWhot is a product of NaijaGamers Limited (RC 8730245).</p>
       <p>
         The privacy policy is not yet finalized or published. This foundation
         does not collect account credentials or personal profile details.

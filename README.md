@@ -3,6 +3,7 @@
 MajeekWhot is a free-to-play gaming platform foundation built with TanStack
 Start, React, TypeScript, TanStack Router, TanStack Query, and Tailwind CSS.
 Cash deposits, stakes, payouts, and cash prizes are not enabled.
+MajeekWhot is a product of NaijaGamers Limited (RC 8730245).
 
 ## Run locally
 
@@ -40,12 +41,14 @@ web platform identity, and a playable local WHOT match against an explicitly
 identified AI with three difficulty levels.
 
 The local WHOT game uses the documented MajeekWhot house rules on its rules
-page and has focused rules/AI tests. It is not authoritative online play:
+page and has focused rules/AI tests. Phase 4 adds a local 3D snooker frame with
+a billiards collision simulation, cushions, pockets, foul scoring, AI shots,
+and player aim/power/spin controls. Neither game is authoritative online play:
 matches are neither persisted nor ranked, and no coins or rewards are issued.
 Not implemented: human multiplayer, account/device history, account deletion,
-identity linking, snooker, table tennis, tournaments, virtual wallet services,
-and admin services. No live player counts, matches, balances, or tournament
-data are fabricated. Private profile data is protected by database RLS. No
+identity linking, table tennis, tournaments, virtual wallet services, and
+admin services. No live player counts, matches, balances, or tournament data
+are fabricated. Private profile data is protected by database RLS. No
 privileged Supabase key or real-money payment action exists in the browser.
 
 A dormant schema foundation exists for NGN manual bank-transfer requests,
@@ -63,6 +66,9 @@ not be treated as published policies.
 - `src/components/` contains shared responsive UI.
 - `src/features/` contains auth and game domain modules.
 - `src/features/whot/rules.ts` contains the pure local WHOT rules and AI.
+- `src/features/snooker/physics.ts` and `rules.ts` contain the local snooker
+  ball simulation and frame rules; `SnookerGame.tsx` renders the 3D practice
+  table with React Three Fiber.
 - `src/lib/supabase.ts` creates a browser Supabase client from public env vars.
 - `src/lib/database.types.ts` defines the typed profile database contract.
 - `src/router.tsx` creates a request-scoped TanStack Query client.

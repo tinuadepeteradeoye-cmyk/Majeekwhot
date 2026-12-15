@@ -32,7 +32,8 @@ export function SiteFooter() {
       </div>
       <div className="container footer-bottom">
         <span>
-          © {new Date().getFullYear()} <strong>MajeekWhot</strong>
+          © {new Date().getFullYear()} <strong>NaijaGamers Limited</strong> (RC
+          8730245) · MajeekWhot
         </span>
         <span>Free to play · Virtual coins only · No cash play</span>
       </div>

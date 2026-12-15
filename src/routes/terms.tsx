@@ -9,6 +9,7 @@ function TermsPage() {
     <section className="content-page">
       <span className="page-kicker">Legal information</span>
       <h1>Terms and conditions</h1>
+      <p>MajeekWhot is a product of NaijaGamers Limited (RC 8730245).</p>
       <p>
         The platform terms are not yet finalized or published. Do not create an
         account or use this early foundation as a live gaming service.
