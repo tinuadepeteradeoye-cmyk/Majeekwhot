@@ -25,6 +25,7 @@ import { Route as GamesIndexRouteImport } from './routes/games/index'
 import { Route as GamesSnookerRouteImport } from './routes/games/snooker'
 import { Route as GamesTableTennisRouteImport } from './routes/games/table-tennis'
 import { Route as GamesWhotRouteImport } from './routes/games/whot'
+import { Route as PlayWhotRouteImport } from './routes/play/whot'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -106,6 +107,11 @@ const GamesWhotRoute = GamesWhotRouteImport.update({
   path: '/games/whot',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PlayWhotRoute = PlayWhotRouteImport.update({
+  id: '/play/whot',
+  path: '/play/whot',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -123,6 +129,7 @@ export interface FileRoutesByFullPath {
   '/games/snooker': typeof GamesSnookerRoute
   '/games/table-tennis': typeof GamesTableTennisRoute
   '/games/whot': typeof GamesWhotRoute
+  '/play/whot': typeof PlayWhotRoute
   '/games/': typeof GamesIndexRoute
 }
 export interface FileRoutesByTo {
@@ -141,6 +148,7 @@ export interface FileRoutesByTo {
   '/games/snooker': typeof GamesSnookerRoute
   '/games/table-tennis': typeof GamesTableTennisRoute
   '/games/whot': typeof GamesWhotRoute
+  '/play/whot': typeof PlayWhotRoute
   '/games': typeof GamesIndexRoute
 }
 export interface FileRoutesById {
@@ -160,6 +168,7 @@ export interface FileRoutesById {
   '/games/snooker': typeof GamesSnookerRoute
   '/games/table-tennis': typeof GamesTableTennisRoute
   '/games/whot': typeof GamesWhotRoute
+  '/play/whot': typeof PlayWhotRoute
   '/games/': typeof GamesIndexRoute
 }
 export interface FileRouteTypes {
@@ -180,6 +189,7 @@ export interface FileRouteTypes {
     | '/games/snooker'
     | '/games/table-tennis'
     | '/games/whot'
+    | '/play/whot'
     | '/games/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -198,6 +208,7 @@ export interface FileRouteTypes {
     | '/games/snooker'
     | '/games/table-tennis'
     | '/games/whot'
+    | '/play/whot'
     | '/games'
   id:
     | '__root__'
@@ -216,6 +227,7 @@ export interface FileRouteTypes {
     | '/games/snooker'
     | '/games/table-tennis'
     | '/games/whot'
+    | '/play/whot'
     | '/games/'
   fileRoutesById: FileRoutesById
 }
@@ -235,6 +247,7 @@ export interface RootRouteChildren {
   GamesSnookerRoute: typeof GamesSnookerRoute
   GamesTableTennisRoute: typeof GamesTableTennisRoute
   GamesWhotRoute: typeof GamesWhotRoute
+  PlayWhotRoute: typeof PlayWhotRoute
   GamesIndexRoute: typeof GamesIndexRoute
 }
 
@@ -352,6 +365,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GamesWhotRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/play/whot': {
+      id: '/play/whot'
+      path: '/play/whot'
+      fullPath: '/play/whot'
+      preLoaderRoute: typeof PlayWhotRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -371,6 +391,7 @@ const rootRouteChildren: RootRouteChildren = {
   GamesSnookerRoute: GamesSnookerRoute,
   GamesTableTennisRoute: GamesTableTennisRoute,
   GamesWhotRoute: GamesWhotRoute,
+  PlayWhotRoute: PlayWhotRoute,
   GamesIndexRoute: GamesIndexRoute,
 }
 export const routeTree = rootRouteImport

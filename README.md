@@ -34,17 +34,19 @@ and profile access cannot be live-tested without a configured Supabase project.
 ## Current status
 
 Implemented foundation: the responsive brand system, public navigation,
-homepage, game catalog and status pages, Supabase email/password auth flows,
-email verification callback, password recovery/reset, RLS-protected editable
-player profiles, web platform identity, tournament status, responsible-play
-information, and a wallet page that explicitly rejects transfers.
+homepage, game catalog, Supabase email/password auth flows, email verification
+callback, password recovery/reset, RLS-protected editable player profiles,
+web platform identity, and a playable local WHOT match against an explicitly
+identified AI with three difficulty levels.
 
-Not implemented: account/device history, account deletion, identity linking,
-gameplay, live matches, tournaments, virtual wallet services, and admin
-services. No live player counts, matches, balances, or tournament data are
-fabricated. Login routes are UI-guarded; private profile data is protected by
-database RLS. No privileged Supabase key or real-money payment action exists
-in the browser.
+The local WHOT game uses the documented MajeekWhot house rules on its rules
+page and has focused rules/AI tests. It is not authoritative online play:
+matches are neither persisted nor ranked, and no coins or rewards are issued.
+Not implemented: human multiplayer, account/device history, account deletion,
+identity linking, snooker, table tennis, tournaments, virtual wallet services,
+and admin services. No live player counts, matches, balances, or tournament
+data are fabricated. Private profile data is protected by database RLS. No
+privileged Supabase key or real-money payment action exists in the browser.
 
 A dormant schema foundation exists for NGN manual bank-transfer requests,
 append-only ledger entries, and payment audit events. RLS is enabled with no
@@ -60,6 +62,7 @@ not be treated as published policies.
 - `src/routes/` uses TanStack Router file-based routing.
 - `src/components/` contains shared responsive UI.
 - `src/features/` contains auth and game domain modules.
+- `src/features/whot/rules.ts` contains the pure local WHOT rules and AI.
 - `src/lib/supabase.ts` creates a browser Supabase client from public env vars.
 - `src/lib/database.types.ts` defines the typed profile database contract.
 - `src/router.tsx` creates a request-scoped TanStack Query client.
@@ -70,6 +73,7 @@ not be treated as published policies.
 ## Checks
 
 ```bash
+npm test
 npm run lint
 npm run check
 npm run build

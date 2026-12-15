@@ -872,6 +872,500 @@ a:focus-visible {
   margin-top: 0.2rem;
 }
 
+.whot-rules-list {
+  display: grid;
+  gap: 0.8rem;
+  padding-left: 1.25rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.whot-page {
+  padding-block: 3.5rem 5rem;
+}
+
+.whot-page-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.whot-page-heading h1 {
+  margin: 0.65rem 0 0;
+  font-size: clamp(2.4rem, 5vw, 3.5rem);
+  letter-spacing: -0.055em;
+}
+
+.whot-page-heading p {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+}
+
+.whot-notice {
+  margin-bottom: 1rem;
+  border: 1px solid rgb(229 199 121 / 19%);
+  border-radius: 9px;
+  padding: 0.8rem 1rem;
+  color: #e6d69d;
+  background: rgb(229 199 121 / 5%);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.whot-game-shell {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #0c1a13;
+  box-shadow: 0 24px 70px rgb(0 0 0 / 22%);
+}
+
+.whot-game-toolbar,
+.whot-game-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.2rem;
+}
+
+.whot-game-toolbar {
+  border-bottom: 1px solid rgb(255 255 255 / 6%);
+}
+
+.whot-opponent {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.whot-avatar {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid rgb(229 199 121 / 27%);
+  border-radius: 50%;
+  color: var(--gold);
+  background: rgb(229 199 121 / 8%);
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.whot-opponent strong,
+.whot-opponent small {
+  display: block;
+}
+
+.whot-opponent strong {
+  font-size: 0.88rem;
+}
+
+.whot-opponent small {
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.74rem;
+}
+
+.difficulty-picker {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--muted);
+  font-size: 0.76rem;
+}
+
+.difficulty-picker select {
+  min-height: 36px;
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 8px;
+  padding: 0.35rem 0.55rem;
+  color: var(--ink);
+  background: #0b1c13;
+}
+
+.difficulty-picker select:disabled {
+  opacity: 0.7;
+}
+
+.whot-table {
+  position: relative;
+  display: flex;
+  min-height: 370px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+  overflow: hidden;
+  padding: 1.6rem 1rem 1.2rem;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgb(33 109 62 / 35%), transparent 57%),
+    linear-gradient(135deg, #102d1c, #0b2115 58%, #102819);
+}
+
+.whot-table::before {
+  position: absolute;
+  inset: 20px;
+  border: 1px solid rgb(229 199 121 / 11%);
+  border-radius: 50% / 35%;
+  content: '';
+  pointer-events: none;
+}
+
+.whot-table-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 340px;
+  height: 180px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgb(72 142 84 / 11%);
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+.whot-opponent-hand,
+.whot-player-hand,
+.whot-center-play,
+.whot-turn-message {
+  position: relative;
+  z-index: 1;
+}
+
+.whot-opponent-hand {
+  display: flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  padding-left: 28px;
+}
+
+.whot-opponent-card {
+  display: block;
+  width: 35px;
+  height: 49px;
+  margin-left: -25px;
+  transform: rotate(calc((var(--card-index, 0) - 2) * 2deg));
+}
+
+.whot-opponent-card:nth-child(odd) {
+  transform: translateY(3px) rotate(-4deg);
+}
+
+.whot-opponent-card:nth-child(even) {
+  transform: translateY(-2px) rotate(4deg);
+}
+
+.whot-card-back-face {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 1px solid rgb(229 199 121 / 55%);
+  border-radius: 8px;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      transparent 0,
+      transparent 5px,
+      rgb(229 199 121 / 16%) 6px,
+      rgb(229 199 121 / 16%) 7px
+    ),
+    #13291e;
+  box-shadow: 0 5px 12px rgb(0 0 0 / 20%);
+}
+
+.whot-center-play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.25rem, 7vw, 5rem);
+}
+
+.whot-pile {
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
+}
+
+.whot-pile-count {
+  color: #dce5d8;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.whot-deck-button {
+  display: grid;
+  width: 70px;
+  justify-items: center;
+  gap: 0.45rem;
+  border: 0;
+  padding: 0;
+  color: var(--gold-strong);
+  background: transparent;
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+
+.whot-deck-button .whot-card-back-face {
+  width: 66px;
+  height: 94px;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.whot-deck-button:not(:disabled):hover .whot-card-back-face {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgb(0 0 0 / 30%);
+}
+
+.whot-deck-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.whot-discard {
+  width: 75px;
+  height: 105px;
+  transform: rotate(2deg);
+}
+
+.whot-card-face {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(255 255 255 / 72%);
+  border-radius: 10px;
+  color: #15231a;
+  background: linear-gradient(145deg, #fbf8ed, #e8e2d0);
+  box-shadow: 0 10px 24px rgb(0 0 0 / 30%);
+}
+
+.whot-card-wild {
+  border-color: rgb(240 217 152 / 70%);
+  color: #f5e8bd;
+  background:
+    repeating-linear-gradient(
+      135deg,
+      transparent 0,
+      transparent 8px,
+      rgb(255 255 255 / 5%) 9px,
+      rgb(255 255 255 / 5%) 11px
+    ),
+    linear-gradient(145deg, #714b24, #342219);
+}
+
+.whot-card-corner {
+  position: absolute;
+  top: 7px;
+  left: 8px;
+  font-size: 0.77rem;
+  font-weight: 850;
+}
+
+.whot-card-center {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.whot-card-wild .whot-card-center {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.whot-card-bottom {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  font-size: 0.48rem;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.whot-turn-message {
+  display: flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  color: #e5eadf;
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+.whot-current-suit {
+  color: var(--gold);
+  font-size: 1.1rem;
+}
+
+.whot-player-hand {
+  display: flex;
+  width: min(100%, 880px);
+  min-height: 130px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(0.25rem, 1.1vw, 0.7rem);
+  padding: 0.35rem 0.15rem 0;
+}
+
+.whot-hand-card {
+  width: clamp(46px, 7.3vw, 74px);
+  height: clamp(68px, 10.8vw, 108px);
+  flex: 0 1 74px;
+  border: 0;
+  border-radius: 11px;
+  padding: 0;
+  background: transparent;
+  transition:
+    transform 160ms ease,
+    filter 160ms ease;
+}
+
+.whot-hand-card .whot-card-face {
+  border-radius: 8px;
+}
+
+.whot-hand-card:not(:disabled) {
+  cursor: pointer;
+}
+
+.whot-hand-card.is-playable {
+  transform: translateY(-8px);
+  filter: drop-shadow(0 7px 8px rgb(229 199 121 / 24%));
+}
+
+.whot-hand-card.is-playable:hover,
+.whot-hand-card.is-playable:focus-visible {
+  transform: translateY(-16px);
+}
+
+.whot-hand-card:disabled:not(.is-playable) {
+  filter: saturate(0.62);
+  opacity: 0.78;
+}
+
+.whot-hand-card.is-drawn {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.whot-pass-button {
+  position: relative;
+  z-index: 2;
+  min-height: 38px;
+  margin-top: -0.2rem;
+  font-size: 0.76rem;
+}
+
+.whot-error {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  border-radius: 8px;
+  padding: 0.45rem 0.75rem;
+  color: #f0c2ba;
+  background: rgb(145 54 44 / 30%);
+  font-size: 0.76rem;
+}
+
+.whot-game-footer {
+  flex-wrap: wrap;
+  border-top: 1px solid rgb(255 255 255 / 6%);
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.whot-game-footer strong {
+  color: var(--ink);
+}
+
+.whot-game-footer .button {
+  min-height: 38px;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.76rem;
+}
+
+.whot-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.5rem;
+  text-align: center;
+  background: #0d1d15;
+}
+
+.whot-result h2,
+.whot-result p {
+  margin: 0;
+}
+
+.whot-result p {
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.whot-suit-backdrop {
+  position: fixed;
+  z-index: 30;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+  background: rgb(0 0 0 / 68%);
+  backdrop-filter: blur(8px);
+}
+
+.whot-suit-dialog {
+  width: min(100%, 460px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.5rem;
+  background: #0d1d15;
+  box-shadow: 0 24px 80px rgb(0 0 0 / 45%);
+}
+
+.whot-suit-dialog h2 {
+  margin: 0.6rem 0 1.2rem;
+}
+
+.whot-suit-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.whot-suit-options .button {
+  justify-content: flex-start;
+}
+
+.whot-suit-options .button span {
+  width: 1.3rem;
+  color: var(--gold);
+  text-align: center;
+}
+
+.whot-cancel-choice {
+  margin-top: 1rem;
+  border: 0;
+  padding: 0.4rem 0;
+  background: none;
+  cursor: pointer;
+}
+
 .tournament-panel {
   display: grid;
   min-height: 200px;
@@ -1085,6 +1579,35 @@ a:focus-visible {
 
   .section {
     padding-block: 3.7rem;
+  }
+
+  .whot-page {
+    padding-block: 2.5rem 3.5rem;
+  }
+
+  .whot-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .whot-game-toolbar,
+  .whot-game-footer {
+    padding-inline: 0.8rem;
+  }
+
+  .whot-table {
+    min-height: 420px;
+    padding-inline: 0.6rem;
+  }
+
+  .whot-table::before {
+    inset: 12px 4px;
+    border-radius: 48% / 25%;
+  }
+
+  .whot-player-hand {
+    min-height: 150px;
+    row-gap: 0.65rem;
   }
 
   .section-heading {
