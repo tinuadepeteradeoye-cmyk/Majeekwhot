@@ -17,6 +17,7 @@ import { Route as RegisterRouteImport } from './routes/register'
 import { Route as ResponsibleGamingRouteImport } from './routes/responsible-gaming'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TournamentsRouteImport } from './routes/tournaments'
+import { Route as WalletRouteImport } from './routes/wallet'
 import { Route as GamesIndexRouteImport } from './routes/games/index'
 import { Route as GamesSnookerRouteImport } from './routes/games/snooker'
 import { Route as GamesTableTennisRouteImport } from './routes/games/table-tennis'
@@ -62,6 +63,11 @@ const TournamentsRoute = TournamentsRouteImport.update({
   path: '/tournaments',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WalletRoute = WalletRouteImport.update({
+  id: '/wallet',
+  path: '/wallet',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const GamesIndexRoute = GamesIndexRouteImport.update({
   id: '/games/',
   path: '/games/',
@@ -92,6 +98,7 @@ export interface FileRoutesByFullPath {
   '/responsible-gaming': typeof ResponsibleGamingRoute
   '/terms': typeof TermsRoute
   '/tournaments': typeof TournamentsRoute
+  '/wallet': typeof WalletRoute
   '/games/snooker': typeof GamesSnookerRoute
   '/games/table-tennis': typeof GamesTableTennisRoute
   '/games/whot': typeof GamesWhotRoute
@@ -106,6 +113,7 @@ export interface FileRoutesByTo {
   '/responsible-gaming': typeof ResponsibleGamingRoute
   '/terms': typeof TermsRoute
   '/tournaments': typeof TournamentsRoute
+  '/wallet': typeof WalletRoute
   '/games/snooker': typeof GamesSnookerRoute
   '/games/table-tennis': typeof GamesTableTennisRoute
   '/games/whot': typeof GamesWhotRoute
@@ -121,6 +129,7 @@ export interface FileRoutesById {
   '/responsible-gaming': typeof ResponsibleGamingRoute
   '/terms': typeof TermsRoute
   '/tournaments': typeof TournamentsRoute
+  '/wallet': typeof WalletRoute
   '/games/snooker': typeof GamesSnookerRoute
   '/games/table-tennis': typeof GamesTableTennisRoute
   '/games/whot': typeof GamesWhotRoute
@@ -137,6 +146,7 @@ export interface FileRouteTypes {
     | '/responsible-gaming'
     | '/terms'
     | '/tournaments'
+    | '/wallet'
     | '/games/snooker'
     | '/games/table-tennis'
     | '/games/whot'
@@ -151,6 +161,7 @@ export interface FileRouteTypes {
     | '/responsible-gaming'
     | '/terms'
     | '/tournaments'
+    | '/wallet'
     | '/games/snooker'
     | '/games/table-tennis'
     | '/games/whot'
@@ -165,6 +176,7 @@ export interface FileRouteTypes {
     | '/responsible-gaming'
     | '/terms'
     | '/tournaments'
+    | '/wallet'
     | '/games/snooker'
     | '/games/table-tennis'
     | '/games/whot'
@@ -180,6 +192,7 @@ export interface RootRouteChildren {
   ResponsibleGamingRoute: typeof ResponsibleGamingRoute
   TermsRoute: typeof TermsRoute
   TournamentsRoute: typeof TournamentsRoute
+  WalletRoute: typeof WalletRoute
   GamesSnookerRoute: typeof GamesSnookerRoute
   GamesTableTennisRoute: typeof GamesTableTennisRoute
   GamesWhotRoute: typeof GamesWhotRoute
@@ -244,6 +257,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TournamentsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/wallet': {
+      id: '/wallet'
+      path: '/wallet'
+      fullPath: '/wallet'
+      preLoaderRoute: typeof WalletRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/games/': {
       id: '/games/'
       path: '/games'
@@ -284,6 +304,7 @@ const rootRouteChildren: RootRouteChildren = {
   ResponsibleGamingRoute: ResponsibleGamingRoute,
   TermsRoute: TermsRoute,
   TournamentsRoute: TournamentsRoute,
+  WalletRoute: WalletRoute,
   GamesSnookerRoute: GamesSnookerRoute,
   GamesTableTennisRoute: GamesTableTennisRoute,
   GamesWhotRoute: GamesWhotRoute,

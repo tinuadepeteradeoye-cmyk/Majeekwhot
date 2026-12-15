@@ -29,6 +29,11 @@ function DashboardPage() {
           Explore the games <span aria-hidden="true">→</span>
         </Link>
       </p>
+      <p>
+        <Link className="text-link" to="/wallet">
+          Payment availability <span aria-hidden="true">→</span>
+        </Link>
+      </p>
     </section>
   )
 }
