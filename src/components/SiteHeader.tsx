@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from '@tanstack/react-router'
 import { Brand } from './Brand'
+import { AuthActions } from '#/features/auth/AuthActions'
 
 const navigation = [
   { label: 'Games', to: '/games' as const },
@@ -44,12 +45,7 @@ export function SiteHeader() {
           </Link>
         </nav>
         <div className="header-actions">
-          <Link className="button button-quiet" to="/login">
-            Log in
-          </Link>
-          <Link className="button button-primary" to="/register">
-            Join the table
-          </Link>
+          <AuthActions />
           <button
             aria-controls="primary-navigation"
             aria-expanded={menuOpen}

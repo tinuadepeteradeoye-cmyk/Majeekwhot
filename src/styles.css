@@ -768,6 +768,110 @@ a:focus-visible {
   color: var(--gold);
 }
 
+.auth-form,
+.profile-form {
+  display: grid;
+  gap: 1.1rem;
+  margin-top: 1.5rem;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.48rem;
+}
+
+.form-label {
+  color: #e5e9e1;
+  font-size: 0.84rem;
+  font-weight: 650;
+}
+
+.form-input {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid rgb(255 255 255 / 13%);
+  border-radius: 9px;
+  padding: 0.75rem 0.85rem;
+  color: var(--ink);
+  background: rgb(3 12 8 / 55%);
+  font-size: 0.95rem;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.form-input::placeholder {
+  color: var(--dim);
+}
+
+.form-input:focus {
+  border-color: rgb(229 199 121 / 72%);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(229 199 121 / 11%);
+}
+
+.form-hint {
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.form-trailing-link {
+  margin-top: -0.5rem;
+  text-align: right;
+  font-size: 0.8rem;
+}
+
+.form-trailing-link a {
+  color: var(--gold);
+}
+
+.form-submit {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 0.2rem;
+  cursor: pointer;
+}
+
+.button:disabled {
+  cursor: wait;
+  opacity: 0.66;
+  transform: none;
+}
+
+.auth-message {
+  margin: 0;
+  border: 1px solid rgb(163 216 173 / 20%);
+  border-radius: 9px;
+  padding: 0.8rem 0.9rem;
+  color: #d3ead5;
+  background: rgb(65 127 75 / 10%);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.auth-message-error {
+  border-color: rgb(238 134 121 / 30%);
+  color: #f0c2ba;
+  background: rgb(145 54 44 / 12%);
+}
+
+.profile-form {
+  max-width: 520px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: clamp(1.2rem, 4vw, 1.75rem);
+  background: rgb(255 255 255 / 2%);
+}
+
+.profile-form h2 {
+  margin: 0 0 0.2rem;
+}
+
+.profile-form .auth-message {
+  margin-top: 0.2rem;
+}
+
 .tournament-panel {
   display: grid;
   min-height: 200px;
